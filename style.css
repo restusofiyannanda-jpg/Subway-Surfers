@@ -1,0 +1,40 @@
+body{
+  margin:0;
+  background:#111;
+  overflow:hidden;
+  font-family:Arial;
+}
+
+#game{
+  position:relative;
+  width:100vw;
+  height:100vh;
+  background:linear-gradient(#333,#111);
+  overflow:hidden;
+}
+
+#player{
+  position:absolute;
+  bottom:80px;
+  width:60px;
+  height:60px;
+  background:lime;
+  border-radius:12px;
+}
+
+.obstacle{
+  position:absolute;
+  width:60px;
+  height:60px;
+  background:red;
+  border-radius:12px;
+  top:-60px;
+}
+
+#score{
+  position:absolute;
+  top:20px;
+  left:20px;
+  color:white;
+  font-size:20px;
+}
